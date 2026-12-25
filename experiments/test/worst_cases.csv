@@ -1,0 +1,101 @@
+pipeline,image,iou,precision,recall,area_px,true_area_px,count,category,stage
+pipeline_a,cju89z6pqpqfx0817mfv8ixjc,0.0,0.0,0.0,126589,4220,76,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju1dg44i4z3w0801nyz4p6zf,1.245655775483003e-05,1.2864880163641276e-05,0.00039231071008238524,77731,2549,125,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju3ykamdj9u208503pygyuc8,3.220134859247905e-05,3.319744512462321e-05,0.001072041166380789,150614,4664,158,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju1b0y2e396p08558ois175d,0.003969523538682118,0.0045518778194467095,0.030093424362199066,73596,11132,154,uneven_illumination,enhancement
+pipeline_a,cju843yjskhq30818qre4rwm2,0.0051899243881705515,0.00597033361812511,0.038188043191993676,97147,15188,40,uneven_illumination,enhancement
+pipeline_a,cju8adb60qbiu080188mxpf8d,0.007834410949701906,0.009497343186954131,0.042827633692907964,98238,21785,51,uneven_illumination,enhancement
+pipeline_a,cju2rmd2rsw9g09888hh1efu0,0.00911568461610751,0.009192886928352345,0.5204878048780488,116068,2050,389,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju0tl3uz8blh0993wxvn7ly3,0.01244983653294907,0.01244983653294907,1.0,129078,1607,125,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju1fuoa4wmc50835qfd11sp9,0.020369790034471952,0.022457972721917623,0.1797044960116026,176552,22064,63,over_segmentation,segmentation (threshold)
+pipeline_a,cju1d50a94qf50855wsowacrc,0.022131643223460486,0.024829068865863113,0.16923908473965527,113496,16651,101,uneven_illumination,enhancement
+pipeline_a,cju357rxxdaz30878y2esjpjt,0.026399267350649694,0.027353930150522256,0.43065930496914584,145427,9237,29,uneven_illumination,enhancement
+pipeline_a,cju2wxv0hxs2f09884w48v8fi,0.02670588666968359,0.026782538300195027,0.903205791106515,163054,4835,114,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju16b6ynq8e40988m8vx0xnj,0.030752323879953615,0.0307913966466862,0.9603716344330678,164494,5274,49,uneven_illumination,enhancement
+pipeline_a,cju6vqarjv7yo0987q4b1btk1,0.030758260042785833,0.039096805382105304,0.12603896103896103,99292,30800,101,uneven_illumination,enhancement
+pipeline_a,cju6vvb8svhed0801jjcquh5e,0.03464995813666768,0.03485358901269759,0.8557146103158373,108052,4401,45,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju2hugv9vget0799hhk7ksvg,0.036965246116465095,0.03712097673313472,0.8980764978996242,109426,4523,125,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju5k7r0yf98c09878csbxb4d,0.037714864921937694,0.03772894030828164,0.9902051376824986,142013,5411,152,over_segmentation,segmentation (threshold)
+pipeline_a,cju88v2f9oi8w0871hx9auh01,0.03897228637413395,0.03921483192087318,0.8630334025891002,137703,6257,59,uneven_illumination,enhancement
+pipeline_a,cju7fnfv02tt90801djnix9m8,0.03932600562628694,0.039329427460989615,0.9977924944812362,137912,5436,172,uneven_illumination,enhancement
+pipeline_a,cju33qpdvc9g0087825jhf3s9,0.039475228107032904,0.04002175279982326,0.7429803344200231,176529,9509,25,uneven_illumination,enhancement
+pipeline_b,cju89z6pqpqfx0817mfv8ixjc,0.0,0.0,0.0,125273,4220,29,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju1dg44i4z3w0801nyz4p6zf,0.0,0.0,0.0,76668,2549,53,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju3ykamdj9u208503pygyuc8,3.220570427434107e-05,3.320207446561261e-05,0.001072041166380789,150593,4664,13,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju1b0y2e396p08558ois175d,0.001981396231787765,0.002277717917592984,0.015001796622349982,73319,11132,32,uneven_illumination,enhancement
+pipeline_b,cju843yjskhq30818qre4rwm2,0.004688111589510016,0.0053912491943816435,0.034698446141690806,97751,15188,16,uneven_illumination,enhancement
+pipeline_b,cju8adb60qbiu080188mxpf8d,0.005656555468704035,0.006876820109334287,0.030892816157906816,97865,21785,18,uneven_illumination,enhancement
+pipeline_b,cju2rmd2rsw9g09888hh1efu0,0.009184433103423534,0.00926973666343795,0.4995121951219512,110467,2050,212,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju0tl3uz8blh0993wxvn7ly3,0.012550079267768867,0.012550079267768867,1.0,128047,1607,46,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju1d50a94qf50855wsowacrc,0.020753760083680683,0.023350154241186853,0.15728785057954478,112162,16651,43,uneven_illumination,enhancement
+pipeline_b,cju1fuoa4wmc50835qfd11sp9,0.02412245063784838,0.02644795599060123,0.21528281363306745,179598,22064,20,over_segmentation,segmentation (threshold)
+pipeline_b,cju6vqarjv7yo0987q4b1btk1,0.026798622926201943,0.034322952899292054,0.10892857142857143,97748,30800,28,uneven_illumination,enhancement
+pipeline_b,cju2wxv0hxs2f09884w48v8fi,0.026996095327857815,0.027066331226606125,0.912306101344364,162970,4835,48,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju357rxxdaz30878y2esjpjt,0.027370761973063484,0.02831665645633381,0.45036267186315904,146910,9237,6,uneven_illumination,enhancement
+pipeline_b,cju16b6ynq8e40988m8vx0xnj,0.03082121149623303,0.03085733719581443,0.9634053849070914,164661,5274,15,uneven_illumination,enhancement
+pipeline_b,cju6vvb8svhed0801jjcquh5e,0.03477764583505933,0.03497824275530043,0.8584412633492388,108010,4401,12,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju2hugv9vget0799hhk7ksvg,0.03754461362525477,0.03770177534520601,0.9000663276586337,107979,4523,42,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju5k7r0yf98c09878csbxb4d,0.03803176403857062,0.03804444192264864,0.9913139900203289,140993,5411,78,over_segmentation,segmentation (threshold)
+pipeline_b,cju88v2f9oi8w0871hx9auh01,0.03919759708217121,0.03941634185280538,0.8759789036279367,139054,6257,12,uneven_illumination,enhancement
+pipeline_b,cju7fnfv02tt90801djnix9m8,0.03930418429713211,0.03930475288058849,0.9996320824135394,138253,5436,65,uneven_illumination,enhancement
+pipeline_b,cju33qpdvc9g0087825jhf3s9,0.039333685586362244,0.039874152843401484,0.7437164791250395,177358,9509,3,uneven_illumination,enhancement
+pipeline_c,cju8aj01yqeqm0850lhdz3xdw,0.0,0.0,0.0,33158,56337,1,uneven_illumination,enhancement
+pipeline_c,cju6ut4l8va6y0755tyw3vfqq,0.0,0.0,0.0,58075,7333,1,uneven_illumination,enhancement
+pipeline_c,cju3ykamdj9u208503pygyuc8,0.0,0.0,0.0,65734,4664,1,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_c,cju843yjskhq30818qre4rwm2,0.0,0.0,0.0,90276,15188,1,uneven_illumination,enhancement
+pipeline_c,cju1b0y2e396p08558ois175d,0.0,0.0,0.0,69867,11132,1,uneven_illumination,enhancement
+pipeline_c,cju89z6pqpqfx0817mfv8ixjc,0.0,0.0,0.0,126658,4220,1,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_c,cjyzjzssvd8pq0838f4nolj5l,0.0,0.0,0.0,81918,9512,1,over_segmentation,segmentation (threshold)
+pipeline_c,cju33za6l2qy70988jhrlp2ev,0.0,0.0,0.0,95776,15707,1,uneven_illumination,enhancement
+pipeline_c,cju2nyc5f02m40801ojqbtiea,0.0,0.0,0.0,116848,26217,1,uneven_illumination,enhancement
+pipeline_c,cju1d50a94qf50855wsowacrc,0.0,0.0,0.0,108388,16651,1,uneven_illumination,enhancement
+pipeline_c,cju35740hzm0g0993zl5ic246,0.0,0.0,0.0,24421,11996,1,uneven_illumination,enhancement
+pipeline_c,cju1dg44i4z3w0801nyz4p6zf,0.0,0.0,0.0,67733,2549,1,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_c,cju3xvoo2iqlc0817eku2r3wl,0.0,0.0,0.0,49345,13898,1,uneven_illumination,enhancement
+pipeline_c,cju1fuoa4wmc50835qfd11sp9,5.059038984954418e-06,5.694663530805282e-06,4.532269760696157e-05,175603,22064,1,over_segmentation,segmentation (threshold)
+pipeline_c,cju1fmsyf6gxb0801cimx2gle,7.734251131134228e-05,9.787129924149742e-05,0.00036859565057132326,81740,21704,1,over_segmentation,segmentation (threshold)
+pipeline_c,cju33mirdc8mj0799k33wzoes,0.0001743155692855967,0.00031373642654210167,0.0003921056071101817,57373,45906,1,uneven_illumination,enhancement
+pipeline_c,cju84aoa3ktwn0755pfl4gfwd,0.0003451094360185269,0.000772294935371108,0.0006235232344447362,73806,91416,1,wrong_boundary,segmentation
+pipeline_c,cju1cnnziug1l0835yh4ropyg,0.0005772354449411354,0.0019003844963981084,0.0008283727291991755,22627,51909,1,uneven_illumination,enhancement
+pipeline_c,cju2xd75m82720801q4s4ik3n,0.001460202044282862,0.0020698394818361027,0.004933216994429156,71020,29798,1,uneven_illumination,enhancement
+pipeline_c,cju8adb60qbiu080188mxpf8d,0.003947690441481608,0.00511265761730862,0.01703006655955933,72565,21785,1,uneven_illumination,enhancement
+pipeline_d,cju7da88w2eod0755wejzynvt,0.0,0.0,0.0,16199,9582,1,uneven_illumination,classification
+pipeline_d,cju3v56bwgy8v0871w14pz8fx,0.0,0.0,0.0,26934,43150,1,uneven_illumination,classification
+pipeline_d,cju6ut4l8va6y0755tyw3vfqq,0.0,0.0,0.0,15296,7333,1,uneven_illumination,classification
+pipeline_d,cju31w6goazci0799n014ly1q,0.0,0.0,0.0,49371,34018,1,uneven_illumination,classification
+pipeline_d,cju843yjskhq30818qre4rwm2,0.0,0.0,0.0,27706,15188,1,uneven_illumination,classification
+pipeline_d,cju84ffdzkrjn08183jh1fxmb,0.0,0.0,0.0,25690,20968,1,uneven_illumination,classification
+pipeline_d,cju8ceacrsqkr0755hdz145es,0.0,0.0,0.0,60680,10921,1,uneven_illumination,classification
+pipeline_d,cju849c23kgnk0817cgv2hw1e,0.0,0.0,0.0,16735,21998,1,uneven_illumination,classification
+pipeline_d,cju5vwbr4lhqn0987a1pji0ux,0.0,0.0,0.0,26686,14102,1,wrong_boundary,classification
+pipeline_d,cju2urqpwvxw70835rvndvtsi,0.0,0.0,0.0,67202,8807,1,over_segmentation,classification
+pipeline_d,cju89z6pqpqfx0817mfv8ixjc,0.0,0.0,0.0,35482,4220,1,small_polyp,classification
+pipeline_d,cjyzjzssvd8pq0838f4nolj5l,0.0,0.0,0.0,45084,9512,1,over_segmentation,classification
+pipeline_d,cju33za6l2qy70988jhrlp2ev,0.0,0.0,0.0,37058,15707,1,uneven_illumination,classification
+pipeline_d,cju1fuoa4wmc50835qfd11sp9,0.0,0.0,0.0,61200,22064,1,over_segmentation,classification
+pipeline_d,cju84ih17kp5l09876bkooocl,0.0,0.0,0.0,28203,29778,1,wrong_boundary,classification
+pipeline_d,cju16b6ynq8e40988m8vx0xnj,0.0,0.0,0.0,34054,5274,1,uneven_illumination,classification
+pipeline_d,cju2nyc5f02m40801ojqbtiea,0.0,0.0,0.0,31582,26217,1,uneven_illumination,classification
+pipeline_d,cju8dpa89u6l80818dj6lldh9,0.0,0.0,0.0,24772,32468,1,wrong_boundary,classification
+pipeline_d,cju0roawvklrq0799vmjorwfv,0.0,0.0,0.0,9949,29543,1,wrong_boundary,classification
+pipeline_d,cju1d50a94qf50855wsowacrc,0.0,0.0,0.0,44341,16651,1,uneven_illumination,classification
+pipeline_f,cju85c2d4ln1b0755zz1z3onx,0.0,0.0,0.0,6064,3804,1,small_polyp,unet
+pipeline_f,cju6vvb8svhed0801jjcquh5e,0.0,1.0,0.0,0,4401,0,missed_polyp,unet
+pipeline_f,cju89z6pqpqfx0817mfv8ixjc,0.0,1.0,0.0,0,4220,0,missed_polyp,unet
+pipeline_f,cju2wxv0hxs2f09884w48v8fi,0.0,0.0,0.0,9743,4835,1,small_polyp,unet
+pipeline_f,cju1c8ffau5770835g0g343o8,0.0,0.0,0.0,11437,9925,1,uneven_illumination,unet
+pipeline_f,cju1djtprvd7b0988thwwrg09,0.0,0.0,0.0,23203,16482,1,uneven_illumination,unet
+pipeline_f,cju2uzabhs6er0993x3aaf87p,0.0,0.0,0.0,11318,27672,1,uneven_illumination,unet
+pipeline_f,cju843yjskhq30818qre4rwm2,0.04101922570450355,1.0,0.04101922570450355,623,15188,1,missed_polyp,unet
+pipeline_f,cju0tl3uz8blh0993wxvn7ly3,0.04347587568916806,0.04350212707561411,0.9863098942128189,36435,1607,1,small_polyp,unet
+pipeline_f,cju2hugv9vget0799hhk7ksvg,0.061875720656266064,0.06193508913424368,0.9847446385142604,71914,4523,1,small_polyp,unet
+pipeline_f,cju3ykamdj9u208503pygyuc8,0.07096278019002451,0.07123098201936376,0.9496140651801029,62178,4664,1,small_polyp,unet
+pipeline_f,cju2ulk385h170799rlklxob0,0.10605571441748916,0.9690265486725663,0.10641645648703056,9492,86434,1,uneven_illumination,unet
+pipeline_f,cju16whaj0e7n0855q7b6cjkm,0.1396619167365186,0.8915544457326318,0.1420754931499062,11213,70364,1,uneven_illumination,unet
+pipeline_f,cju5ht88gedbu0755xrcuddcx,0.15856197486801993,0.9711943527268587,0.1593112078142801,8783,53543,1,uneven_illumination,unet
+pipeline_f,ck2bxw18mmz1k0725litqq2mc,0.1837812946850537,0.957389053721356,0.185296956516427,15841,81847,1,uneven_illumination,unet
+pipeline_f,cju414lf2l1lt0801rl3hjllj,0.1863438650160126,0.8712705330204492,0.19161956254608012,8949,40690,1,uneven_illumination,unet
+pipeline_f,cju5k7r0yf98c09878csbxb4d,0.19513956595529555,0.19518890413927617,0.9987063389391979,27686,5411,1,over_segmentation,unet
+pipeline_f,cju2mh8t6p07008350e01tx2a,0.23141282905924768,0.2316523444415694,0.9955519138475946,73429,17086,1,over_segmentation,unet
+pipeline_f,cju42py9mlqyd0818u3d1d7ga,0.23504807692307692,0.30346982268109496,0.5104050668151447,48331,28736,1,uneven_illumination,unet
+pipeline_f,cju5yeqiwmkgl0801fzv2douc,0.23521431969133735,0.958228665757554,0.23765107958489828,13933,56179,1,wrong_boundary,unet

@@ -1,0 +1,16 @@
+# Data and zip archives (only the README and the download script of data/ are kept)
+data/*
+!data/README.md
+!data/download.py
+*.zip
+
+# Virtual environment and IDE
+venv/
+.venv/
+env/
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc

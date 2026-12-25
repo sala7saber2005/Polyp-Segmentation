@@ -1,0 +1,57 @@
+{
+    "paths": {
+        "dataset_zip": "data/dataset.zip",
+        "images": "data/resized_dataset/images",
+        "masks": "data/resized_dataset/masks",
+        "external_source": "data/cvc_clinicdb/CVC-ClinicDB",
+        "external_images": "data/external_dataset/images",
+        "external_masks": "data/external_dataset/masks",
+        "models": "models",
+        "experiments": "experiments"
+    },
+    "image_size": [512, 512],
+    "ground_truth_threshold": 0,
+    "external": {
+        "name": "CVC-ClinicDB",
+        "image_folder": "Original",
+        "mask_folder": "Ground Truth",
+        "mask_threshold": 127
+    },
+    "split": {
+        "test_fraction": 0.30,
+        "val_fraction": 0.20,
+        "seed": 42,
+        "duplicate_similarity": 0.98
+    },
+    "degradation": {
+        "gaussian": {"low": 15, "medium": 25, "high": 40},
+        "salt_pepper": {"low": 0.02, "medium": 0.05, "high": 0.10},
+        "speckle": {"low": 0.05, "medium": 0.10, "high": 0.20},
+        "poisson": {"low": 255, "medium": 128, "high": 64},
+        "blur": {"low": 3, "medium": 5, "high": 9}
+    },
+    "baselines": {
+        "threshold": 127,
+        "opening_size": 3
+    },
+    "learning": {
+        "work_size": [256, 256],
+        "seed": 42,
+        "probability_thresholds": [0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50,
+                                   0.55, 0.60, 0.65, 0.70, 0.75, 0.80]
+    },
+    "evaluation": {
+        "worst_images": 20,
+        "bootstrap_repeats": 2000,
+        "bootstrap_seed": 42,
+        "example_percentiles": [5, 25, 50, 75, 95],
+        "failure_rules": {
+            "missed_area_ratio": 0.10,
+            "small_polyp_fraction": 0.02,
+            "illumination_spread": 45,
+            "contrast_span": 95,
+            "over_segmentation_ratio": 2.5,
+            "fragment_count": 5
+        }
+    }
+}

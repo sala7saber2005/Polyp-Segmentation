@@ -1,0 +1,14 @@
+{
+    "pipeline": "pipeline_b",
+    "base": "pipeline_a",
+    "config": {
+        "denoise": "median",
+        "kernel_size": 5,
+        "alpha_trim": 2,
+        "cutoff_d0": 60.0,
+        "order": 2,
+        "block_size": 101,
+        "c": -5,
+        "detector": "sobel"
+    }
+}

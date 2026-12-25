@@ -1,0 +1,76 @@
+{
+    "reference": "pipeline_c",
+    "parameter_studies": {
+        "enhancement": {
+            "stage": "enhancement", "factor": "enhancement",
+            "values": ["none", "negative", "log", "gamma", "stretch", "hist_eq",
+                       "clahe", "laplacian", "gradient", "unsharp"]
+        },
+        "smoothing": {
+            "stage": "denoising", "factor": "denoise",
+            "values": ["none", "mean", "gaussian", "median", "alpha_trimmed", "butterworth"]
+        },
+        "kernel": {"stage": "denoising", "factor": "kernel_size", "values": [3, 5, 7]},
+        "cutoff": {
+            "stage": "frequency", "factor": "cutoff_d0", "values": [30.0, 60.0, 90.0],
+            "fixed": {"denoise": "butterworth"}
+        },
+        "threshold": {
+            "stage": "segmentation", "factor": "segmentation",
+            "values": ["global", "otsu", "adaptive"]
+        },
+        "detector": {
+            "stage": "segmentation", "factor": "detector",
+            "values": ["roberts", "prewitt", "sobel", "laplacian", "log", "canny"],
+            "fixed": {"segmentation": "edge"}
+        },
+        "se_size": {"stage": "morphology", "factor": "se_size", "values": [5, 9, 15]},
+        "se_shape": {
+            "stage": "morphology", "factor": "se_shape", "values": ["ellipse", "rect"]
+        },
+        "op_order": {
+            "stage": "morphology", "factor": "op_order",
+            "values": ["none", "open", "close", "open_then_close", "close_then_open"]
+        }
+    },
+    "ablations": [
+        {
+            "question": "with vs without enhancement", "stage": "enhancement",
+            "changes": {"enhancement": "none"}
+        },
+        {
+            "question": "spatial (median) vs frequency (Butterworth) smoothing",
+            "stage": "denoising", "changes": {"denoise": "butterworth"}
+        },
+        {
+            "question": "with vs without morphology", "stage": "morphology",
+            "changes": {
+                "op_order": "none", "fill_holes": false, "min_area": 0,
+                "keep_largest": false
+            }
+        },
+        {
+            "question": "closing then opening vs opening then closing",
+            "stage": "morphology", "changes": {"op_order": "open_then_close"}
+        },
+        {
+            "question": "with vs without ROI (black border ignored)",
+            "stage": "segmentation", "changes": {"use_roi": false}
+        },
+        {
+            "question": "red channel vs gray", "stage": "channel",
+            "changes": {"channel": "gray"}
+        }
+    ],
+    "noise_robustness": {"sigmas": [10, 25, 40], "seeds": [0, 1, 2]},
+    "restoration": {
+        "images": 10,
+        "noise_types": ["gaussian", "salt_pepper", "speckle", "poisson"],
+        "levels": ["low", "medium", "high"],
+        "seeds": [42, 43, 44],
+        "kernel_size": 3,
+        "cutoffs": [30, 60, 90],
+        "butterworth_order": 2,
+        "wiener_k": 0.01
+    }
+}

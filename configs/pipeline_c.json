@@ -1,0 +1,13 @@
+{
+    "pipeline": "pipeline_c",
+    "base": "pipeline_b",
+    "config": {
+        "exclude_highlights": true,
+        "op_order": "close_then_open",
+        "se_shape": "ellipse",
+        "se_size": 9,
+        "min_area": 500,
+        "fill_holes": true,
+        "keep_largest": true
+    }
+}

@@ -1,0 +1,61 @@
+pipeline,image,iou,precision,recall,area_px,true_area_px,count,category,stage
+pipeline_a,cju76o55nymqd0871h31sph9w,1.3246085781651522e-05,1.3414535991200065e-05,0.001053740779768177,149092,1898,138,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju1egh885m1l0855ci1lt37c,2.2554016870404617e-05,2.448130240528796e-05,0.00028640985249892595,81695,6983,33,uneven_illumination,enhancement
+pipeline_a,cju1ddr6p4k5z08780uuuzit2,0.0002880184331797235,0.0003093800692342425,0.004154036151341641,119594,8907,146,uneven_illumination,enhancement
+pipeline_a,cju8chxndsre008015uisl4si,0.0016011156160421454,0.001833641404805915,0.012468577174459528,67625,9945,104,uneven_illumination,enhancement
+pipeline_a,cju2phaksnahz0993yxogjcpv,0.006361202211765451,0.007050848648221483,0.06106463878326996,113887,13150,138,uneven_illumination,enhancement
+pipeline_a,cju2lyynuymli0855g7fxgbhe,0.00814596080682039,0.009132135778255139,0.07014187788936713,96363,12546,96,over_segmentation,segmentation (threshold)
+pipeline_a,cju6v6g6kvdw007552x6mb0po,0.00905229486490384,0.012039579791639422,0.03519906203802824,114705,39234,41,uneven_illumination,enhancement
+pipeline_a,cju17r8il13910799dr2wme2e,0.013027637461533995,0.013185828356509539,0.5205916473317865,136131,3448,62,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju8bj2ssrmlm0871gc2ug2rs,0.013139952894508491,0.01314356062954467,0.9795379537953796,112907,1515,50,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju31t8xd17bk0835rnb893jk,0.01373479708414626,0.013789003878461869,0.7774725274725275,102618,1820,375,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju1dnz61vfp40988e78bkjga,0.013939844330582391,0.015681788181458177,0.11150043799274184,113635,15982,150,over_segmentation,segmentation (threshold)
+pipeline_a,cju8bgdmqrksy0801tozdmraa,0.014604763357085424,0.015652742387210365,0.17907530171681116,134609,11766,146,uneven_illumination,enhancement
+pipeline_a,cju5k503sfa5f0871lx0rpu5y,0.015864422016099375,0.02702279450147903,0.036998213222156046,57470,41975,160,uneven_illumination,enhancement
+pipeline_a,cju1f79yhsb5w0993txub59ol,0.01803223889466647,0.018053920049581656,0.9375603476021886,161350,3107,156,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju5hyi9yegob0755ho3do8en,0.018379799750530966,0.02152065619843845,0.11184966354833416,126669,24372,185,uneven_illumination,enhancement
+pipeline_a,cju87kbcen2av0987usezo8kn,0.02134763974712667,0.02517346522292382,0.12316457183131681,83302,17026,134,over_segmentation,segmentation (threshold)
+pipeline_a,cju5xneamme2p0801qdf7fdwv,0.02321518562069545,0.02515892723208109,0.23105731291379655,137327,14953,118,uneven_illumination,enhancement
+pipeline_a,cju8c6hnxsdvr0801wn0vrsa6,0.024109156900323944,0.02419080358054525,0.8771983955569269,117524,3241,98,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_a,cju1euant5l960878iqj5vvto,0.024356647436312957,0.031751732296772014,0.09467716535433071,47336,15875,272,uneven_illumination,enhancement
+pipeline_a,cju43kj2pm34f0850l28ahpni,0.024697915283494888,0.024697915283494888,1.0,143089,3534,154,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju1egh885m1l0855ci1lt37c,0.0,0.0,0.0,81492,6983,5,uneven_illumination,enhancement
+pipeline_b,cju76o55nymqd0871h31sph9w,0.0,0.0,0.0,148205,1898,54,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju1ddr6p4k5z08780uuuzit2,0.00016350683224977615,0.0001756601895457093,0.0023576961940047153,119549,8907,78,uneven_illumination,enhancement
+pipeline_b,cju8chxndsre008015uisl4si,0.001385816051153631,0.001573911722881087,0.011463046757164403,72431,9945,53,uneven_illumination,enhancement
+pipeline_b,cju2phaksnahz0993yxogjcpv,0.004237356275629171,0.00471601027320644,0.040076045627376426,111747,13150,85,uneven_illumination,enhancement
+pipeline_b,cju2lyynuymli0855g7fxgbhe,0.007012879422786078,0.00791381765607505,0.05802646261756735,91991,12546,35,over_segmentation,segmentation (threshold)
+pipeline_b,cju5k503sfa5f0871lx0rpu5y,0.00772580128039384,0.013468924108833234,0.01779630732578916,55461,41975,54,uneven_illumination,enhancement
+pipeline_b,cju6v6g6kvdw007552x6mb0po,0.008342726819933416,0.011105585943974806,0.03244634755569149,114627,39234,14,uneven_illumination,enhancement
+pipeline_b,cju8bgdmqrksy0801tozdmraa,0.013127093817019667,0.014105084005452259,0.1591874893761686,132789,11766,62,uneven_illumination,enhancement
+pipeline_b,cju8bj2ssrmlm0871gc2ug2rs,0.013239696062629518,0.01324204148877748,0.9867986798679867,112898,1515,24,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju1dnz61vfp40988e78bkjga,0.013504065359990573,0.015208082666855404,0.10755850331623076,113032,15982,68,over_segmentation,segmentation (threshold)
+pipeline_b,cju17r8il13910799dr2wme2e,0.013617444154796711,0.013771857634969303,0.5484338747099768,137309,3448,29,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju31t8xd17bk0835rnb893jk,0.014395335182523132,0.014453569686127826,0.7813186813186813,98384,1820,178,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju5hyi9yegob0755ho3do8en,0.01683221276566933,0.019760426685319576,0.10200229771869358,125807,24372,86,uneven_illumination,enhancement
+pipeline_b,cju1f79yhsb5w0993txub59ol,0.01823766439236626,0.01825526439512038,0.9497907949790795,161652,3107,53,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju87kbcen2av0987usezo8kn,0.02223563224268955,0.0262183576743569,0.1276870668389522,82919,17026,52,over_segmentation,segmentation (threshold)
+pipeline_b,cju5xneamme2p0801qdf7fdwv,0.023869009241349666,0.02584783668007302,0.2376780579147997,137497,14953,36,uneven_illumination,enhancement
+pipeline_b,cju8c6hnxsdvr0801wn0vrsa6,0.024271844660194174,0.024354123508363437,0.8778154890465906,116818,3241,39,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju43kj2pm34f0850l28ahpni,0.024651055726452802,0.024651055726452802,1.0,143361,3534,77,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_b,cju2qs32r1vys07999conmbvx,0.02519522278364722,0.025233763097059127,0.9428448646325741,173894,4654,16,small_polyp,segmentation (polyp too small for one threshold)
+pipeline_c,cju1ddr6p4k5z08780uuuzit2,0.0,0.0,0.0,115722,8907,1,uneven_illumination,enhancement
+pipeline_c,cju6v6g6kvdw007552x6mb0po,0.0,0.0,0.0,112857,39234,1,uneven_illumination,enhancement
+pipeline_c,cju7dvl5m2n4t0755hlnnjjet,0.0,0.0,0.0,82463,7818,1,over_segmentation,segmentation (threshold)
+pipeline_c,cju7ey10f2rvf0871bwbi9x82,0.0,0.0,0.0,47822,16265,1,uneven_illumination,enhancement
+pipeline_c,cju40w3hbkwpn08015rbs3wko,0.0,0.0,0.0,120885,18556,1,over_segmentation,segmentation (threshold)
+pipeline_c,cju1egh885m1l0855ci1lt37c,0.0,0.0,0.0,76263,6983,1,uneven_illumination,enhancement
+pipeline_c,cju5woy82m07m08505dmjg7g1,0.0,0.0,0.0,75084,44042,1,wrong_boundary,segmentation
+pipeline_c,cju2phaksnahz0993yxogjcpv,0.0,0.0,0.0,106873,13150,1,uneven_illumination,enhancement
+pipeline_c,cju32l161bi1v07990vm376in,0.0,0.0,0.0,161716,8764,1,uneven_illumination,enhancement
+pipeline_c,cju774fmayxif0818u2g79usw,0.0,0.0,0.0,122907,16043,1,uneven_illumination,enhancement
+pipeline_c,cju13fwthn9mq0835gacxgy01,0.0,0.0,0.0,56476,37426,1,uneven_illumination,enhancement
+pipeline_c,cju2t16vuucaq0835xcpsivn2,0.0,0.0,0.0,25600,18000,1,wrong_boundary,segmentation
+pipeline_c,cju7ea4om2l910801bohqjccy,0.0,0.0,0.0,100709,15536,1,uneven_illumination,enhancement
+pipeline_c,cju2xlcqxy9c60988vjacdznb,0.0,0.0,0.0,98709,50342,1,uneven_illumination,enhancement
+pipeline_c,cju8cbsyssiqj0871gr4jedjp,0.0,0.0,0.0,25795,38520,1,uneven_illumination,enhancement
+pipeline_c,cju1dnz61vfp40988e78bkjga,0.0,0.0,0.0,94723,15982,1,over_segmentation,segmentation (threshold)
+pipeline_c,cju85omszllp30850b6rm9mi3,0.0,0.0,0.0,90491,32941,1,over_segmentation,segmentation (threshold)
+pipeline_c,cju1ewnoh5z030855vpex9uzt,0.0,0.0,0.0,79476,27746,1,over_segmentation,segmentation (threshold)
+pipeline_c,cju85plp7lmkw0850rx42jdpf,0.0,0.0,0.0,69124,81718,1,wrong_boundary,segmentation
+pipeline_c,cju7ejm2l2ncl0801wq6y84nw,0.0,0.0,0.0,122355,18415,1,over_segmentation,segmentation (threshold)

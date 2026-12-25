@@ -1,0 +1,35 @@
+{
+    "pipeline": "pipeline_f",
+    "base": "pipeline_c",
+    "config": {
+        "probability_threshold": 0.45,
+        "refine": true,
+        "object_choice": "largest",
+        "prefilter": false,
+        "prefilter_size": 5
+    },
+    "training": {
+        "base_channels": 16,
+        "dropout": 0.2,
+        "epochs": 60,
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "warmup_fraction": 0.1,
+        "augmentation": {
+            "zoom": [0.75, 1.25],
+            "shift": 0.1,
+            "contrast": [0.8, 1.2],
+            "brightness": 0.15,
+            "tint": 0.06
+        }
+    },
+    "notes": {
+        "best_epoch": 56,
+        "parameters": 1945521,
+        "train_images": 558,
+        "val_images": 140,
+        "selected_on": "validation part of the development set",
+        "val_iou_mean": 0.7285
+    }
+}
